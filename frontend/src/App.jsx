@@ -135,7 +135,7 @@ function App() {
 
 
     const response = await fetch(
-      "http://127.0.0.1:8000/encrypt",
+      "https://hybridsteg.onrender.com/encrypt",
       {
         method: "POST",
         body: formData
@@ -255,7 +255,7 @@ const handleDecrypt = async () => {
     );
 
     const response = await fetch(
-      "http://127.0.0.1:8000/decrypt",
+      "https://hybridsteg.onrender.com/decrypt",
       {
         method: "POST",
         body: formData
