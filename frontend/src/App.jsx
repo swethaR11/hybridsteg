@@ -297,7 +297,7 @@ const handleDecrypt = async () => {
           <div className="logo-icon">S</div>
 
           <div>
-            <h1>StegoCrypt</h1>
+            <h1>HybridSteg</h1>
             <p>Multi-Layer Encryption & Steganography</p>
           </div>
         </div>
@@ -618,7 +618,7 @@ const handleDecrypt = async () => {
 
                     <a
                       href={stegoImage}
-                      download="stegocrypt.png"
+                      download="hybridsteg.png"
                       className="download-button"
                     >
                       ⬇ Download Stego Image
@@ -942,7 +942,7 @@ const handleDecrypt = async () => {
       <footer>
 
         <p>
-          StegoCrypt • Hill Cipher + S-DES + Steganography
+          HybridSteg • Hill Cipher + S-DES + Steganography
         </p>
 
       </footer>

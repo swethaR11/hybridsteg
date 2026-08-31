@@ -140,7 +140,7 @@ def extract_data(image_file):
     ):
 
         raise ValueError(
-            "No valid StegoCrypt data found."
+            "No valid HybridSteg data found."
         )
 
     length_start = len(

@@ -17,7 +17,7 @@ import base64
 
 
 app = FastAPI(
-    title="StegoCrypt API",
+    title="HybridSteg API",
     description="Hill Cipher + S-DES + Steganography",
     version="1.0"
 )
@@ -44,7 +44,7 @@ app.add_middleware(
 def home():
 
     return {
-        "message": "StegoCrypt API is running",
+        "message": "HybridSteg API is running",
         "status": "success"
     }
 
